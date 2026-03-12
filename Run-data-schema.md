@@ -1,7 +1,8 @@
+```
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://example.org/schemas/run.schema.json",
-  "title": "Workshop Conversational Agent Run",
+  "title": "TREC 2026 UserSim Run Format",
   "type": "object",
   "required": ["run_id", "agents", "scenarios", "conversations"],
   "properties": {
