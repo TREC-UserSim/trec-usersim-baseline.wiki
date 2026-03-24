@@ -46,8 +46,8 @@ sequenceDiagram
        Note over Simulator,Agent: Repeat for all of the other scenarios
     end 
     
-    Note over Simulator,Agent: If the run is complete, the server return a status code 404
+    Note over Simulator,Agent: If the run is complete, the server return a status code 428
 
     Simulator->>API: POST /run/continue
-    API-->>Simulator: 400
+    API-->>Simulator: 428
     
